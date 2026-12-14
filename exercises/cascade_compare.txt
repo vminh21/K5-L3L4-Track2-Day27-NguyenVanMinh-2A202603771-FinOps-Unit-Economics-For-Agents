@@ -1,0 +1,8 @@
+
+Phí chuyển cho người 0.00 USD | Sonnet 0.00818616 USD/resolved
+th=0.6 | resolution=90.5% | USD/resolved=0.00199430 | tiết kiệm=75.64%
+Đắt hơn Sonnet: [1.0]
+
+Phí chuyển cho người 1.50 USD | Sonnet 0.03412716 USD/resolved
+th=1.0 | resolution=98.3% | USD/resolved=0.03453646 | tiết kiệm=-1.20%
+Đắt hơn Sonnet: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
